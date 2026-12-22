@@ -1,0 +1,59 @@
+{
+  "$schema": "https://json-schema.org/draft/2020-12/schema",
+  "title": "vMAR.LSS language profile v1",
+  "type": "object",
+  "properties": {
+    "schema_version": {
+      "const": "lss.profile.v1"
+    },
+    "id": {
+      "type": "string",
+      "minLength": 1
+    },
+    "language": {
+      "type": "string",
+      "minLength": 1
+    },
+    "revision": {
+      "type": "string",
+      "minLength": 1
+    },
+    "normalization": {
+      "type": "string",
+      "minLength": 1
+    },
+    "tokenization": {
+      "type": "string",
+      "minLength": 1
+    },
+    "morphology": {
+      "type": "string",
+      "minLength": 1
+    },
+    "syntax": {
+      "type": "string",
+      "minLength": 1
+    },
+    "semantics": {
+      "type": "string",
+      "minLength": 1
+    },
+    "resource_id": {
+      "type": "string",
+      "minLength": 1
+    }
+  },
+  "required": [
+    "schema_version",
+    "id",
+    "language",
+    "revision",
+    "normalization",
+    "tokenization",
+    "morphology",
+    "syntax",
+    "semantics",
+    "resource_id"
+  ],
+  "additionalProperties": false
+}

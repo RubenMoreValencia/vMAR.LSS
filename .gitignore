@@ -1,0 +1,15 @@
+/build*/
+/.DS_Store
+.Rhistory
+.Rproj.user/
+*.o
+*.so
+*.dylib
+*.a
+
+.build-python/
+__pycache__/
+*.pyc
+.providers/
+build-h12/
+release-h12/

@@ -1,0 +1,5 @@
+{
+  "project": "vMAR.LSS",
+  "module": "core",
+  "target": "lss_python_core"
+}
