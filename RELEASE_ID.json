@@ -1,12 +1,17 @@
 {
   "project": "vMAR.LSS",
-  "software_version": "0.2.0-h02",
-  "native_version": "0.2.0",
-  "abi": 1,
-  "milestone": "LSS-H02",
-  "status": "local-candidate",
-  "previous_milestone": "LSS-H01",
-  "macos_acceptance": "pending",
-  "r_acceptance": "pending",
-  "external_vmar_dependencies": []
+  "version": "0.2.1-h22-candidate",
+  "milestone": "LSS-H22",
+  "state": "candidate-local-validation",
+  "api_change": "additive",
+  "abi": "existing ABI retained; new symbols in core and multilingual/lexical APIs",
+  "formal_acceptance": "pending-owner",
+  "publication": "owner-managed",
+  "previous_release": "docs/RELEASE_PRE_H22.json",
+  "validation": {
+    "linux_release": "passed",
+    "macos": "pending",
+    "R": "pending",
+    "full_h22": "pending"
+  }
 }

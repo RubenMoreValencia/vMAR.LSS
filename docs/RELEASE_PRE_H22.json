@@ -1,0 +1,12 @@
+{
+  "project": "vMAR.LSS",
+  "software_version": "0.2.0-h02",
+  "native_version": "0.2.0",
+  "abi": 1,
+  "milestone": "LSS-H02",
+  "status": "local-candidate",
+  "previous_milestone": "LSS-H01",
+  "macos_acceptance": "pending",
+  "r_acceptance": "pending",
+  "external_vmar_dependencies": []
+}

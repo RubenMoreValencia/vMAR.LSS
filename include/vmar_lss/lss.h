@@ -5,7 +5,7 @@
 #ifdef __cplusplus
 extern "C" {
 #endif
-#define VMAR_LSS_VERSION "0.2.0-h02"
+#define VMAR_LSS_VERSION "0.2.1-h22-candidate"
 #define VMAR_LSS_ABI 1
 typedef enum {
  VMAR_LSS_OK=0, VMAR_LSS_ARGUMENT=1, VMAR_LSS_UTF8=2,
